@@ -1,0 +1,24 @@
+# Build files
+build/
+bin/
+lib/
+
+# IDE configurations
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Downloaded models & weights
+models_dir/
+*.bin
+*.gguf
+*.safetensors
+
+# Test artifacts and caches
+test_vocab.txt
+server_vocab.txt
+
+# Local environments / logs
+*.log
+.env
